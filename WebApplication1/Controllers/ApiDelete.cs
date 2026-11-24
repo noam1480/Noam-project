@@ -25,6 +25,14 @@ namespace WebApplication1.Controllers
             return x;
         }
         [HttpDelete]
+        public int DeleteManagerAndUser(Manager manager)
+        {
+            ManagerDB db = new ManagerDB();
+            db.DeleteFromManager(manager);
+            int x = db.SaveChanges();
+            return x;
+        }
+        [HttpDelete]
         public int DeleteManager(Manager manager)
         {
             ManagerDB db = new ManagerDB();
