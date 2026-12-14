@@ -56,11 +56,6 @@ namespace ViewModel
                 command.Parameters.Add(new OleDbParameter("@id", m.Id));
             }
         }
-
-        protected override void CreateUpdatedSQL(BaseEntity entity, OleDbCommand cmd)
-        {
-            throw new NotImplementedException();
-        }
         public override void Insert(BaseEntity entity)
         {
             BaseEntity reqEntity = this.NewEntity();

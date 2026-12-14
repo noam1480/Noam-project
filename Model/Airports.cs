@@ -13,5 +13,9 @@ namespace Model
 
         public string AirportName { get => airportName; set => airportName = value; }
         public Country Country { get => country; set => country = value; }
+        public override string ToString()
+        {
+            return airportName+" "+country;
+        }
     }
 }

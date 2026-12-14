@@ -13,8 +13,9 @@ namespace Service
         string uri;
         public HttpClient client;
         public APInterface() 
-        { 
-            uri = "http://localhost:5183";
+        {
+            uri = "https://q0vr51mw-5183.euw.devtunnels.ms";
+            //uri = "http://localhost:5183";
             client = new HttpClient();
         }
 

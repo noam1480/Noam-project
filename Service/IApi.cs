@@ -7,8 +7,6 @@ using Model;
 
 namespace Service
 {
-    public interface IApi
-    {
         public interface IApi
         {
             public Task<UsersList> GetUsers();
@@ -46,44 +44,4 @@ namespace Service
             public Task<int> InsertAirports(Airports ap);
             public Task<int> DeleteAirports(int id);
         }
-
-        //public Task<UsersList> GetUsers();
-        //public Task<int> UpdateUsers();
-        //public Task<int> InsertUsers();
-        //public Task<int> DeleteUsers();
-
-        //public Task<PlanesList> GetPlanes();
-        //public Task<int> UpdatePlanes();
-        //public Task<int> InsertPlanes();
-        //public Task<int> DeletePlanes();
-
-
-        //public Task<ManagerList> GetManager();
-        //public Task<int> InsertManager();
-        //public Task<int> DeletefromManager();
-        //public Task<int> DeleteManagerAndUser();
-
-        //public Task<FlightList> GetFlights();
-        //public Task<int> UpdateFlights();
-        //public Task<int> InsertFlights();
-        //public Task<int> DeleteFlights();
-
-        //public Task<CountryList> GetCountry();
-        //public Task<int> UpdateCountry();
-        //public Task<int> InsertCountry();
-        //public Task<int> DeleteCountry();
-
-        //public Task<BookingsList> GetBookings();
-        //public Task<int> UpdateBookings();
-        //public Task<int> InsertBookings();
-        //public Task<int> DeleteBookings();
-
-        //public Task<AirportsList> GetAirports();
-        //public Task<int> UpdateAirports();
-        //public Task<int> InsertAirports();
-        //public Task<int> DeleteAirports();
-
-
-
-    }
 }
